@@ -26,5 +26,5 @@ article {
   background: aqua;
 }
 section {
-  flex-wrap: wrap;
+  flex-wrap: reverse-wrap;
 }
